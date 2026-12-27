@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 865.28 127.2">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">THE STANDARD / 黄金基准</text>
+    <text x="72" y="131.4" font-size="44" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">好文案不是感觉，是 5 篇真实案例的分布</text>
+    <text x="72" y="175.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">从五篇市场验证过的文案里，蒸馏出密度、语气与结构。</text>
+  </g>
+  <g id="big-stats" data-pptx-bounds="72 206 392 395.6">
+    <text x="72" y="347.1" font-size="166" font-family="Arial" text-anchor="start" letter-spacing="-2" font-weight="bold" font-style="normal" fill="#111111">318</text>
+    <rect x="72" y="386" width="392" height="12" fill="#FFD43B" stroke="none" />
+    <text x="72" y="435.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">条可扫描条目 / 5 篇真实案例</text>
+    <text x="72" y="539.4" font-size="84" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F6B4F">0</text>
+    <use data-icon="tabler-outline/check" x="142" y="490" size="34" fill="#1F6B4F" stroke-width="2" />
+    <text x="72" y="595.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">方法签名串 · XML 标签 · 直角引号</text>
+  </g>
+  <g id="case-ledger" data-pptx-bounds="559.5 189.5 649 377">
+    <line x1="560" y1="190" x2="560" y2="566" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="596" y="211.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">01</text>
+    <rect x="632" y="204" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="654" y="214.95" font-size="27" font-family="Cambria" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">Claude Code</text>
+    <text x="654" y="242.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">从0到1全攻略</text>
+    <text x="1208" y="216.45" font-size="17" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#111111">11 模块 / 63 条</text>
+    <line x1="596" y1="258" x2="1208" y2="258" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="596" y="287.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">02</text>
+    <rect x="632" y="280" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="654" y="290.95" font-size="27" font-family="Cambria" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">Docker</text>
+    <text x="654" y="318.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">从0到1保姆级实战</text>
+    <text x="1208" y="292.45" font-size="17" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#111111">10 模块 / 64 条</text>
+    <line x1="596" y1="334" x2="1208" y2="334" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="596" y="363.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">03</text>
+    <rect x="632" y="356" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="654" y="366.95" font-size="27" font-family="Cambria" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">MCP</text>
+    <text x="654" y="394.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">基础 + 进阶全套</text>
+    <text x="1208" y="368.45" font-size="17" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#111111">9 模块 / 60 条</text>
+    <line x1="596" y1="410" x2="1208" y2="410" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="596" y="439.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">04</text>
+    <rect x="632" y="432" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="654" y="442.95" font-size="27" font-family="Cambria" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">LangChain</text>
+    <text x="654" y="470.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">1.0 框架入门实战</text>
+    <text x="1208" y="444.45" font-size="17" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#111111">11 模块 / 62 条</text>
+    <line x1="596" y1="486" x2="1208" y2="486" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="596" y="515.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">05</text>
+    <rect x="632" y="508" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="654" y="518.95" font-size="27" font-family="Cambria" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">Maven</text>
+    <text x="654" y="546.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">韩顺平全套实战</text>
+    <text x="1208" y="520.45" font-size="17" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#111111">11 模块 / 47 条</text>
+    <line x1="596" y1="562" x2="1208" y2="562" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="note" data-pptx-bounds="72 620 400.68 21.6">
+    <text x="72" y="635.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">阈值全部来自这五篇的实测分布，不是拍脑袋。</text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-4" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">04 / 12</text>
+  </g>
+</svg>

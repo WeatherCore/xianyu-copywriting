@@ -1,0 +1,1193 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "canonical_authoring": true,
+  "target": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "4145fd3f65917540842e0d833bd40c76097fd9aab37dc26528e4c5c54b009bc5",
+    "file_count": 12,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "a85a8ecba4a8542a21583e4ccf84ef8d27b96ba94d02e778b97578e39f0ca29c"
+      },
+      {
+        "file": "02_the_shift.svg",
+        "sha256": "6426bf06137c2c647d4de3e51f2c608a315b12e16eb8b8782d48ce0a6ec1ffe0"
+      },
+      {
+        "file": "03_failure.svg",
+        "sha256": "59ce2583d07a9c6577b77ea3987b59157cf7a658908c1c1ca35174310ce98219"
+      },
+      {
+        "file": "04_standard.svg",
+        "sha256": "d79c1bc87aebd84ffd84253eb6885f5c91ca377e283083bee10a3772bf757911"
+      },
+      {
+        "file": "05_full_text.svg",
+        "sha256": "6c3daa6d2b156733cc56e534f6f080b3120bd195764aeb8db4241f29cf8d84f8"
+      },
+      {
+        "file": "06_skeleton.svg",
+        "sha256": "372bd5bf709151496b0817e897a8d1383b4e5d0279c4976e2104f683756963fa"
+      },
+      {
+        "file": "07_facts.svg",
+        "sha256": "adb16b9d366f47c1d5641d5ea180bb2dd9a5aaab32e307c0645ea8483e90136b"
+      },
+      {
+        "file": "08_gate.svg",
+        "sha256": "938ae3953124484fb369b50073517e2f61cc49f98fb0daebfcb01fa3822a2b10"
+      },
+      {
+        "file": "09_compliance.svg",
+        "sha256": "827df47c644d2ec0ac94bdfc87ab71012c9068aebc6fb4c7f5cd93911bdc7b9c"
+      },
+      {
+        "file": "10_workflow.svg",
+        "sha256": "5b9c530660aac6d2aa31cbdf0d8ce7d3bbbb8f208858cd09ef5739137367fdac"
+      },
+      {
+        "file": "11_quickstart.svg",
+        "sha256": "a50e59c2f4e3b01afe5f813bfb5b38503f61a4256c9f73899bb33dccb888b52a"
+      },
+      {
+        "file": "12_closing.svg",
+        "sha256": "a32b058e5475431d91fa9a6be889b805c3dfff6f4571b2830fc06278d2509669"
+      }
+    ]
+  },
+  "summary": {
+    "total": 12,
+    "passed": 8,
+    "warnings": 4,
+    "errors": 0,
+    "file_errors": 0,
+    "file_warnings": 4,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 4,
+      "issues": [
+        {
+          "file": "06_skeleton.svg",
+          "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 24.03% of 233 body characters below 12.75 pt (30% limit)."
+        },
+        {
+          "file": "08_gate.svg",
+          "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 31.06% of 235 body characters below 12.75 pt (30% limit)."
+        },
+        {
+          "file": "10_workflow.svg",
+          "message": "Body font median 13.5 pt (balanced, target 13.5 pt), 40.12% of 172 body characters below 12.75 pt (30% limit)."
+        },
+        {
+          "file": "11_quickstart.svg",
+          "message": "Body font median 12 pt (balanced, target 13.5 pt), 59.63% of 327 body characters below 12.75 pt (30% limit)."
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 12,
+    "totals": {
+      "text_elements": 239,
+      "image_placements": 0,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 28,
+      "svg_geometry_elements": 234,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 11,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "shaped_clips": 0,
+      "icons": 11,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 0,
+      "ellipse": 0,
+      "line": 52,
+      "path": 1,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 181
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 0,
+      "slice": 0,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": []
+  },
+  "typography": {
+    "total_visible_chars": 2883,
+    "p10_pt": 9.8,
+    "p50_pt": 12.8,
+    "p90_pt": 21.0,
+    "pct_below_11pt": 22.6,
+    "pct_below_12pt": 23.7,
+    "smallest_slides": [
+      {
+        "slide": "11_quickstart.svg",
+        "visible_chars": 399,
+        "p50_pt": 12.0,
+        "pct_below_11pt": 11.5
+      },
+      {
+        "slide": "06_skeleton.svg",
+        "visible_chars": 264,
+        "p50_pt": 12.8,
+        "pct_below_11pt": 26.9
+      },
+      {
+        "slide": "12_closing.svg",
+        "visible_chars": 208,
+        "p50_pt": 12.8,
+        "pct_below_11pt": 26.4
+      }
+    ],
+    "densest_slides": [
+      {
+        "slide": "11_quickstart.svg",
+        "visible_chars": 399,
+        "p50_pt": 12.0
+      },
+      {
+        "slide": "08_gate.svg",
+        "visible_chars": 266,
+        "p50_pt": 12.8
+      },
+      {
+        "slide": "04_standard.svg",
+        "visible_chars": 265,
+        "p50_pt": 12.8
+      }
+    ],
+    "by_category": {
+      "body": {
+        "pct_chars": 86.7,
+        "p50_pt": 13.5
+      },
+      "footer_source": {
+        "pct_chars": 13.3,
+        "p50_pt": 9.8
+      }
+    }
+  },
+  "font_usage": [
+    {
+      "family": "Consolas",
+      "language": "zh-CN",
+      "slots": [
+        "latin",
+        "ea"
+      ],
+      "digits": true
+    },
+    {
+      "family": "Cambria",
+      "language": "zh-CN",
+      "slots": [
+        "latin"
+      ],
+      "digits": false
+    },
+    {
+      "family": "Microsoft YaHei",
+      "language": "zh-CN",
+      "slots": [
+        "ea",
+        "latin"
+      ],
+      "digits": true
+    },
+    {
+      "family": "Arial",
+      "language": "zh-CN",
+      "slots": [
+        "latin"
+      ],
+      "digits": true
+    }
+  ],
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": [],
+    "visual_craft": []
+  },
+  "diagnostics": [
+    {
+      "page": "06_skeleton.svg",
+      "severity": "warning",
+      "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 24.03% of 233 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 233,
+        "body_median_pt": 12.75,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 24.03,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "08_gate.svg",
+      "severity": "warning",
+      "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 31.06% of 235 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 235,
+        "body_median_pt": 12.75,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 31.06,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "10_workflow.svg",
+      "severity": "warning",
+      "message": "Body font median 13.5 pt (balanced, target 13.5 pt), 40.12% of 172 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 172,
+        "body_median_pt": 13.5,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 40.12,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "11_quickstart.svg",
+      "severity": "warning",
+      "message": "Body font median 12 pt (balanced, target 13.5 pt), 59.63% of 327 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 327,
+        "body_median_pt": 12.0,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 59.63,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    }
+  ],
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 27,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Cambria",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 2,
+        "overlapping_root_bounds": [
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"top\"> data-pptx-bounds by 1136.0px x 26.4px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"headline\"> data-pptx-bounds by 593.1px x 322.4px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"sub\"> data-pptx-bounds by 467.0px x 99.6px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"divider\"> data-pptx-bounds by 12.0px x 546.8px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"listing\"> data-pptx-bounds by 372.8px x 538.9px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "a85a8ecba4a8542a21583e4ccf84ef8d27b96ba94d02e778b97578e39f0ca29c"
+    },
+    {
+      "file": "02_the_shift.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\02_the_shift.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 5
+      },
+      "passed": true,
+      "source_sha256": "6426bf06137c2c647d4de3e51f2c608a315b12e16eb8b8782d48ce0a6ec1ffe0"
+    },
+    {
+      "file": "03_failure.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\03_failure.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "59ce2583d07a9c6577b77ea3987b59157cf7a658908c1c1ca35174310ce98219"
+    },
+    {
+      "file": "04_standard.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\04_standard.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 30,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 7,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Cambria",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 30,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "d79c1bc87aebd84ffd84253eb6885f5c91ca377e283083bee10a3772bf757911"
+    },
+    {
+      "file": "05_full_text.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\05_full_text.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 5,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 88,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 7,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Cambria",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "6c3daa6d2b156733cc56e534f6f080b3120bd195764aeb8db4241f29cf8d84f8"
+    },
+    {
+      "file": "06_skeleton.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\06_skeleton.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Body font median 12.75 pt (balanced, target 13.5 pt), 24.03% of 233 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 34,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 13,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 9,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 34,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "372bd5bf709151496b0817e897a8d1383b4e5d0279c4976e2104f683756963fa"
+    },
+    {
+      "file": "07_facts.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\07_facts.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 2,
+        "overlapping_root_bounds": [
+          "<g id=\"top\"> data-pptx-bounds overlaps <g id=\"zero-skip\"> data-pptx-bounds by 334.0px x 1.2px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "adb16b9d366f47c1d5641d5ea180bb2dd9a5aaab32e307c0645ea8483e90136b"
+    },
+    {
+      "file": "08_gate.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\08_gate.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Body font median 12.75 pt (balanced, target 13.5 pt), 31.06% of 235 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "938ae3953124484fb369b50073517e2f61cc49f98fb0daebfcb01fa3822a2b10"
+    },
+    {
+      "file": "09_compliance.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\09_compliance.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "827df47c644d2ec0ac94bdfc87ab71012c9068aebc6fb4c7f5cd93911bdc7b9c"
+    },
+    {
+      "file": "10_workflow.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\10_workflow.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Body font median 13.5 pt (balanced, target 13.5 pt), 40.12% of 172 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 7,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "5b9c530660aac6d2aa31cbdf0d8ce7d3bbbb8f208858cd09ef5739137367fdac"
+    },
+    {
+      "file": "11_quickstart.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\11_quickstart.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Body font median 12 pt (balanced, target 13.5 pt), 59.63% of 327 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 23,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 3,
+        "overlapping_root_bounds": [
+          "<g id=\"top\"> data-pptx-bounds overlaps <g id=\"output-card\"> data-pptx-bounds by 22.1px x 5.9px"
+        ],
+        "hyperlinks": 1
+      },
+      "passed": true,
+      "source_sha256": "a50e59c2f4e3b01afe5f813bfb5b38503f61a4256c9f73899bb33dccb888b52a"
+    },
+    {
+      "file": "12_closing.svg",
+      "path": "D:\\1\\xianyu-copywriting\\xianyu-promo_20261226\\svg_output\\12_closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 10,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Cambria",
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 10,
+        "tspan_elements": 2,
+        "overlapping_root_bounds": [
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"top\"> data-pptx-bounds by 1136.0px x 26.4px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"headline\"> data-pptx-bounds by 746.2px x 154.9px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"subline\"> data-pptx-bounds by 460.9px x 60.5px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"cta\"> data-pptx-bounds by 420.0px x 72.0px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"repo\"> data-pptx-bounds by 417.7px x 20.4px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"license\"> data-pptx-bounds by 306.4px x 20.4px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"fish-mark\"> data-pptx-bounds by 280.0px x 330.0px",
+          "<g id=\"grid\"> data-pptx-bounds overlaps <g id=\"footer-12\"> data-pptx-bounds by 1036.0px x 15.6px"
+        ],
+        "hyperlinks": 2
+      },
+      "passed": true,
+      "source_sha256": "a32b058e5475431d91fa9a6be889b805c3dfff6f4571b2830fc06278d2509669"
+    }
+  ]
+}

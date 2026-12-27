@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 657.14 129.2">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">MECHANISM 03 / 05</text>
+    <text x="72" y="131.4" font-size="44" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">每个卖点，都要能回到 PDF 里</text>
+    <text x="72" y="177.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">事实反推 + 完整阅读，堵住编造与漏读。</text>
+  </g>
+  <g id="zero-skip" data-pptx-bounds="72 184 334 395.2">
+    <use data-icon="tabler-outline/file-text" x="72" y="184" size="38" fill="#1F6B4F" stroke-width="2" />
+    <text x="72" y="356" font-size="160" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F6B4F">0</text>
+    <text x="72" y="450.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">页静默跳过</text>
+    <rect x="72" y="474" width="110" height="8" fill="#FFD43B" stroke="none" />
+    <text x="72" y="523.8" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">已读页数 = 总页数</text>
+    <use data-icon="tabler-outline/check" x="372" y="498" size="34" fill="#1F6B4F" stroke-width="2" />
+    <text x="72" y="573.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">交付前对账，不靠印象。</text>
+  </g>
+  <g id="fact-rules" data-pptx-bounds="649.5 216 559 258.5">
+    <rect x="650" y="224" width="12" height="12" fill="#FFD43B" stroke="none" />
+    <text x="680" y="236.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">数字实测</text>
+    <text x="680" y="265.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">页数、字数、章节数，从 PDF 反推。</text>
+    <line x1="650" y1="294" x2="1208" y2="294" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <rect x="650" y="314" width="12" height="12" fill="#FFD43B" stroke="none" />
+    <text x="680" y="326.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">证据抽验</text>
+    <text x="680" y="355.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">写“全程带截图”之前，先抽验截图。</text>
+    <line x1="650" y1="384" x2="1208" y2="384" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <rect x="650" y="404" width="12" height="12" fill="#FFD43B" stroke="none" />
+    <text x="680" y="416.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">背书零编造</text>
+    <text x="680" y="445.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">查无依据的“状元 / 985”不写。</text>
+    <line x1="650" y1="474" x2="1208" y2="474" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="fallback" data-pptx-bounds="650 510 558 110">
+    <rect x="650" y="510" width="558" height="110" fill="#E8EBE3" stroke="none" />
+    <use data-icon="tabler-outline/eye" x="670" y="532" size="30" fill="#111111" stroke-width="2" />
+    <text x="712" y="536.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">扫描版 → 逐页视觉阅读<tspan x="712" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">个别页读不出 → 明示第 X–Y 页</tspan><tspan x="712" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">绝不静默跳过</tspan></text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-7" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">07 / 12</text>
+  </g>
+</svg>

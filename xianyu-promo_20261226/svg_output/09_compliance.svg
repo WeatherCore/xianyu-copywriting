@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 419.76 129.2">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#C63C27">MECHANISM 05 / 05</text>
+    <text x="72" y="131.4" font-size="44" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">先划红线，再谈转化</text>
+    <text x="72" y="177.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">合规不是免责声明，是文案的一部分。</text>
+  </g>
+  <g id="stamp" data-pptx-bounds="78 228 464 184">
+    <rect x="80" y="230" width="460" height="180" fill="none" stroke="#C63C27" stroke-width="4" />
+    <rect x="94" y="244" width="432" height="152" fill="none" stroke="#C63C27" stroke-width="1.5" />
+    <text x="310" y="327.1" font-size="46" text-anchor="middle" font-weight="bold" font-style="normal" fill="#C63C27">重要声明！！！</text>
+    <text x="310" y="367.9" font-size="14" font-family="Consolas" text-anchor="middle" letter-spacing="1.5" font-weight="normal" font-style="normal" fill="#C63C27">COMPLIANCE / 合规红线</text>
+  </g>
+  <g id="left-note" data-pptx-bounds="80 450 373.12 71.6" font-weight="normal" font-style="normal" text-anchor="start">
+    <text x="80" y="468.7" font-size="22" fill="#111111">只服务于自产学习资料的合规变现。</text>
+    <text x="80" y="515.3" font-size="18" fill="#5F635C">拒绝盗版、拒绝代写、拒绝编造。</text>
+  </g>
+  <g id="red-lines" data-pptx-bounds="639.5 210 569 274.5">
+    <use data-icon="tabler-outline/ban" x="640" y="212" size="38" fill="#C63C27" stroke-width="2" />
+    <text x="692" y="230.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">盗版转卖</text>
+    <text x="692" y="261.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">他人付费网课、题库、电子书扫描件</text>
+    <line x1="640" y1="292" x2="1208" y2="292" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/ban" x="640" y="308" size="38" fill="#C63C27" stroke-width="2" />
+    <text x="692" y="326.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">代写代做</text>
+    <text x="692" y="357.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">代写作业、代做项目</text>
+    <line x1="640" y1="388" x2="1208" y2="388" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/ban" x="640" y="404" size="38" fill="#C63C27" stroke-width="2" />
+    <text x="692" y="422.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">虚假背书</text>
+    <text x="692" y="453.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">查无依据的状元整理、985 学霸</text>
+    <line x1="640" y1="484" x2="1208" y2="484" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="category-note" data-pptx-bounds="640 514 438.08 46.75">
+    <text x="640" y="528.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">声明段按品类定制：Docker 禁搭建非法服务，<tspan x="640" dy="26.35" data-paragraph-soft-break="0" data-paragraph-line-break="1">Nmap 禁未授权扫描，LangChain 禁违规 AI 应用。</tspan></text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-9" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">09 / 12</text>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 735.74 129.2">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">THE PIPELINE / 工作流</text>
+    <text x="72" y="131.4" font-size="44" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">从一份 PDF，到一条能上架的文案</text>
+    <text x="72" y="177.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">6 个步骤，每一步都有可验证的输出。</text>
+  </g>
+  <g id="timeline" data-pptx-bounds="89.11 208 1092.92 197.2">
+    <line x1="160" y1="330" x2="1100" y2="330" fill="none" stroke="#111111" stroke-width="2" stroke-opacity="1" />
+    <use data-icon="tabler-outline/file-text" x="143" y="208" size="34" fill="#111111" stroke-width="2" />
+    <text x="160" y="287.4" font-size="44" font-family="Arial" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">01</text>
+    <rect x="153" y="323" width="14" height="14" fill="#FFD43B" stroke="#111111" stroke-width="1.5" />
+    <text x="160" y="368.7" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">盘点</text>
+    <text x="160" y="399.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5F635C">单份 / 多份同系列</text>
+    <use data-icon="tabler-outline/eye" x="331" y="208" size="34" fill="#111111" stroke-width="2" />
+    <text x="348" y="287.4" font-size="44" font-family="Arial" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">02</text>
+    <rect x="341" y="323" width="14" height="14" fill="#FFD43B" stroke="#111111" stroke-width="1.5" />
+    <text x="348" y="368.7" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">读完</text>
+    <text x="348" y="399.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5F635C">已读页数 = 总页数</text>
+    <use data-icon="tabler-outline/search" x="519" y="208" size="34" fill="#111111" stroke-width="2" />
+    <text x="536" y="287.4" font-size="44" font-family="Arial" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">03</text>
+    <rect x="529" y="323" width="14" height="14" fill="#FFD43B" stroke="#111111" stroke-width="1.5" />
+    <text x="536" y="368.7" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">提取</text>
+    <text x="536" y="399.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5F635C">章节、名词、证据</text>
+    <use data-icon="tabler-outline/bolt" x="707" y="208" size="34" fill="#111111" stroke-width="2" />
+    <text x="724" y="287.4" font-size="44" font-family="Arial" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">04</text>
+    <rect x="717" y="323" width="14" height="14" fill="#FFD43B" stroke="#111111" stroke-width="1.5" />
+    <text x="724" y="368.7" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">生成</text>
+    <text x="724" y="399.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5F635C">冻结骨架 + 句式库</text>
+    <use data-icon="tabler-outline/list-check" x="895" y="208" size="34" fill="#111111" stroke-width="2" />
+    <text x="912" y="287.4" font-size="44" font-family="Arial" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">05</text>
+    <rect x="905" y="323" width="14" height="14" fill="#FFD43B" stroke="#111111" stroke-width="1.5" />
+    <text x="912" y="368.7" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">体检</text>
+    <text x="912" y="399.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5F635C">gate.py，出带即返工</text>
+    <use data-icon="tabler-outline/package" x="1083" y="208" size="34" fill="#111111" stroke-width="2" />
+    <text x="1100" y="287.4" font-size="44" font-family="Arial" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">06</text>
+    <rect x="1093" y="323" width="14" height="14" fill="#FFD43B" stroke="#111111" stroke-width="1.5" />
+    <text x="1100" y="368.7" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">交付</text>
+    <text x="1100" y="399.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5F635C">写文件 + 对话贴全文</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="72 492 1136 74">
+    <rect x="72" y="492" width="1136" height="74" fill="#111111" stroke="none" />
+    <text x="96" y="531.8" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFD43B">输入是 PDF，输出是能直接上架的商品详情页。</text>
+    <use data-icon="tabler-outline/arrow-right" x="1120" y="514" size="32" fill="#FFD43B" stroke-width="2" />
+  </g>
+  <g id="note" data-pptx-bounds="72 590 457.49 21.6">
+    <text x="72" y="605.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">多份同系列 PDF 自动合并为一条商品，不额外询问。</text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-10" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">10 / 12</text>
+  </g>
+</svg>

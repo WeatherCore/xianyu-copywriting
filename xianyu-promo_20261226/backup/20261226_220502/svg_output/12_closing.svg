@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="ending" font-family="Microsoft YaHei">
+  <defs>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#111111" stroke-width="0.5" stroke-opacity="0.055" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#FFD43B" />
+  <g id="grid" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" fill-opacity="1" stroke="none" />
+  </g>
+  <g id="top" data-pptx-bounds="72 50 1136 26.4">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">OPEN SOURCE / MIT</text>
+    <text x="1208" y="68.7" font-size="22" font-family="Cambria" text-anchor="end" font-weight="normal" font-style="italic" fill="#111111">xianyu-copywriting</text>
+  </g>
+  <g id="headline" data-pptx-bounds="72 136 746.24 154.88">
+    <text x="72" y="190.4" font-size="64" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">把你会的东西，<tspan x="72" dy="78.08" data-paragraph-soft-break="0" data-paragraph-line-break="1">写成别人愿意买的样子。</tspan></text>
+  </g>
+  <g id="subline" data-pptx-bounds="72 320 460.9 60.5">
+    <text x="72" y="338.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">xianyu-copywriting<tspan x="72" dy="34.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">把自产学习笔记变成闲鱼商品文案的 AI Skill</tspan></text>
+  </g>
+  <a href="https://github.com/WeatherCore/xianyu-copywriting">
+    <g id="cta" data-pptx-bounds="72 430 420 72">
+      <rect x="72" y="430" width="420" height="72" fill="#111111" stroke="none" />
+      <use data-icon="simple-icons/github" x="96" y="450" size="32" fill="#FFD43B" stroke-width="2" />
+      <text x="140" y="466.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFD43B">去 GitHub 点个 Star</text>
+    </g>
+  </a>
+  <a href="https://github.com/WeatherCore/xianyu-copywriting">
+    <g id="repo" data-pptx-bounds="72 530 417.7 20.4">
+      <text x="72" y="544.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="0.2" font-weight="normal" font-style="normal" fill="#111111">github.com/WeatherCore/xianyu-copywriting</text>
+    </g>
+  </a>
+  <g id="license" data-pptx-bounds="72 574 306.42 20.4">
+    <text x="72" y="588.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">MIT License · 可自由 Fork / 改 / 用</text>
+  </g>
+  <g id="fish-mark" data-pptx-bounds="880 210 280 330">
+    <use data-icon="tabler-outline/fish" x="880" y="210" size="260" fill="#111111" stroke-width="2" />
+    <rect x="1020" y="500" width="140" height="40" fill="#111111" stroke="none" />
+    <text x="1090" y="521.9" font-size="14" font-family="Consolas" text-anchor="middle" letter-spacing="0.8" font-weight="normal" font-style="normal" fill="#FFD43B">OPEN SOURCE</text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#111111" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-12" data-pptx-bounds="72 675 1036 15.6" fill="#111111" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">12 / 12</text>
+  </g>
+</svg>

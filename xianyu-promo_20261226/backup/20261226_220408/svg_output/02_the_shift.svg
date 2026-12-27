@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 523.64 252.8">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">THE SHIFT / 为什么需要它</text>
+    <text x="72" y="146.7" font-size="62" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">文案不是作文。</text>
+    <text x="72" y="208.3" font-size="38" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">它是一条完整的商品详情页。</text>
+    <text x="72" y="267.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C" data-pptx-reflow-width="620">闲鱼买家不会读你的学习过程。他们只想知道：<tspan x="72" dy="33.6" data-paragraph-join-space="0">这份笔记讲什么、值不值、能不能直接上手。</tspan></text>
+  </g>
+  <g id="promises" data-pptx-bounds="787.5 150 421 422.5">
+    <text x="788" y="204.4" font-size="64" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">01</text>
+    <rect x="788" y="222" width="64" height="6" fill="#FFD43B" stroke="none" />
+    <text x="888" y="177.8" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">读得全</text>
+    <text x="888" y="213.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">已读页数 = 总页数；<tspan x="888" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">读不动就转视觉阅读。</tspan></text>
+    <line x1="788" y1="272" x2="1208" y2="272" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="788" y="354.4" font-size="64" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">02</text>
+    <rect x="788" y="372" width="64" height="6" fill="#FFD43B" stroke="none" />
+    <text x="888" y="327.8" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">写得像</text>
+    <text x="888" y="363.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">五篇全文做范本，<tspan x="888" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">冻结骨架锁住结构。</tspan></text>
+    <line x1="788" y1="422" x2="1208" y2="422" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="788" y="504.4" font-size="64" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">03</text>
+    <rect x="788" y="522" width="64" height="6" fill="#FFD43B" stroke="none" />
+    <text x="888" y="477.8" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">卖得动</text>
+    <text x="888" y="513.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">编号模块、关键词矩阵、<tspan x="888" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">完整交付行。</tspan></text>
+    <line x1="788" y1="572" x2="1208" y2="572" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="pull-quote" data-pptx-bounds="72 498 424.56 137.6">
+    <rect x="72" y="500" width="5" height="58" fill="#FFD43B" stroke="none" />
+    <text x="98" y="519.25" font-size="25" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">不生成万能模板文案，<tspan x="98" dy="35.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">只复刻经过市场验证的黄金案例。</tspan></text>
+    <text x="98" y="631.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="0.8" font-weight="normal" font-style="normal" fill="#5F635C">— README / xianyu-copywriting</text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-2" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">02 / 12</text>
+  </g>
+</svg>

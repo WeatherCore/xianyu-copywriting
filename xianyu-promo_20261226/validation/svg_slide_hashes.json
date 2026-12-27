@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "hashes": {
+    "svg_output/01_cover.svg": "a85a8ecba4a8542a21583e4ccf84ef8d27b96ba94d02e778b97578e39f0ca29c",
+    "svg_output/02_the_shift.svg": "6426bf06137c2c647d4de3e51f2c608a315b12e16eb8b8782d48ce0a6ec1ffe0",
+    "svg_output/03_failure.svg": "59ce2583d07a9c6577b77ea3987b59157cf7a658908c1c1ca35174310ce98219",
+    "svg_output/04_standard.svg": "d79c1bc87aebd84ffd84253eb6885f5c91ca377e283083bee10a3772bf757911",
+    "svg_output/05_full_text.svg": "6c3daa6d2b156733cc56e534f6f080b3120bd195764aeb8db4241f29cf8d84f8",
+    "svg_output/06_skeleton.svg": "372bd5bf709151496b0817e897a8d1383b4e5d0279c4976e2104f683756963fa",
+    "svg_output/07_facts.svg": "adb16b9d366f47c1d5641d5ea180bb2dd9a5aaab32e307c0645ea8483e90136b",
+    "svg_output/08_gate.svg": "938ae3953124484fb369b50073517e2f61cc49f98fb0daebfcb01fa3822a2b10",
+    "svg_output/09_compliance.svg": "827df47c644d2ec0ac94bdfc87ab71012c9068aebc6fb4c7f5cd93911bdc7b9c",
+    "svg_output/10_workflow.svg": "5b9c530660aac6d2aa31cbdf0d8ce7d3bbbb8f208858cd09ef5739137367fdac",
+    "svg_output/11_quickstart.svg": "a50e59c2f4e3b01afe5f813bfb5b38503f61a4256c9f73899bb33dccb888b52a",
+    "svg_output/12_closing.svg": "a32b058e5475431d91fa9a6be889b805c3dfff6f4571b2830fc06278d2509669"
+  }
+}

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 559.68 129.2">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">MECHANISM 02 / 05</text>
+    <text x="72" y="131.4" font-size="44" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">骨架冻结，只允许内容变化</text>
+    <text x="72" y="177.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">8 个段落，顺序与句式全部锁定。禁止增删、禁止调序。</text>
+  </g>
+  <g id="big-eight" data-pptx-bounds="72 208 275.6 395">
+    <text x="72" y="378" font-size="200" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">8</text>
+    <use data-icon="tabler-outline/lock" x="194" y="236" size="46" fill="#111111" stroke-width="2" />
+    <rect x="72" y="470" width="110" height="10" fill="#FFD43B" stroke="none" />
+    <text x="72" y="512.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">个锁定段落</text>
+    <text x="72" y="565" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">段落顺序、句式严格按模板，<tspan x="72" dy="31" data-paragraph-soft-break="0" data-paragraph-line-break="1">只有内容填充变化。</tspan></text>
+  </g>
+  <g id="receipt" data-pptx-bounds="469.25 199.25 750.75 442.75">
+    <rect x="482" y="212" width="738" height="430" fill="#FFD43B" stroke="none" />
+    <path fill="#FFFFFF" stroke="#111111" stroke-width="1.5" d="M470 200 L1208 200 L1208 630 L1196 638 L1184 630 L1172 638 L1160 630 L1148 638 L1136 630 L1124 638 L1112 630 L1100 638 L1088 630 L1076 638 L1064 630 L1052 638 L1040 630 L1028 638 L1016 630 L1004 638 L992 630 L980 638 L968 630 L956 638 L944 630 L932 638 L920 630 L908 638 L896 630 L884 638 L872 630 L860 638 L848 630 L836 638 L824 630 L812 638 L800 630 L788 638 L776 630 L764 638 L752 630 L740 638 L728 630 L716 638 L704 630 L692 638 L680 630 L668 638 L656 630 L644 638 L632 630 L620 638 L608 630 L596 638 L584 630 L572 638 L560 630 L548 638 L536 630 L524 638 L512 630 L500 638 L488 630 L476 638 L470 630 L470 200 Z" />
+    <rect x="470" y="200" width="738" height="44" fill="#111111" stroke="none" />
+    <text x="492" y="225.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.5" font-weight="normal" font-style="normal" fill="#FFD43B">THE FROZEN SKELETON</text>
+    <use data-icon="tabler-outline/lock" x="1158" y="208" size="26" fill="#FFD43B" stroke-width="2" />
+    <text x="492" y="269.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">01</text>
+    <rect x="532" y="263" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="266" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">主标题</text>
+    <text x="740" y="266.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">《主题 + 全套 + 定位词》</text>
+    <line x1="492" y1="288" x2="1188" y2="288" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="492" y="314.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">02</text>
+    <rect x="532" y="308" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="311" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">副标题</text>
+    <text x="740" y="311.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">5–8 个技术词，以可复现承诺收尾</text>
+    <line x1="492" y1="333" x2="1188" y2="333" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="492" y="359.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">03</text>
+    <rect x="532" y="353" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="356" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">首段</text>
+    <text x="740" y="356.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">身份 + 来源 + 覆盖 + 承诺</text>
+    <line x1="492" y1="378" x2="1188" y2="378" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="492" y="404.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">04</text>
+    <rect x="532" y="398" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="401" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">模块清单</text>
+    <text x="740" y="401.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">按章节切分，每模块 4–7 条</text>
+    <line x1="492" y1="423" x2="1188" y2="423" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="492" y="449.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">05</text>
+    <rect x="532" y="443" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="446" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">重要声明</text>
+    <text x="740" y="446.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">按品类定制合规红线</text>
+    <line x1="492" y1="468" x2="1188" y2="468" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="492" y="494.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">06</text>
+    <rect x="532" y="488" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="491" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">适合群体</text>
+    <text x="740" y="491.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">4–5 条画像 + 痛点</text>
+    <line x1="492" y1="513" x2="1188" y2="513" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="492" y="539.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">07</text>
+    <rect x="532" y="533" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="536" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">关键词</text>
+    <text x="740" y="536.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">15–20 个，三类混合</text>
+    <line x1="492" y1="558" x2="1188" y2="558" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="492" y="584.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">08</text>
+    <rect x="532" y="578" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <text x="552" y="581" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">交付行</text>
+    <text x="740" y="581.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">秒发、无延迟</text>
+    <line x1="492" y1="603" x2="1188" y2="603" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="1" />
+    <text x="1180" y="621.9" font-size="14" font-family="Consolas" text-anchor="end" letter-spacing="0.8" font-weight="normal" font-style="normal" fill="#5F635C">8 / 8 LOCKED</text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-6" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">06 / 12</text>
+  </g>
+</svg>

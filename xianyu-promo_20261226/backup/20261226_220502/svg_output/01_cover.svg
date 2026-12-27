@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Microsoft YaHei">
+  <defs>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#111111" stroke-width="0.5" stroke-opacity="0.055" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#FFD43B" />
+  <g id="grid" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" fill-opacity="1" stroke="none" />
+  </g>
+  <g id="top" data-pptx-bounds="72 50 1136 26.4">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">AI SKILL / 2026</text>
+    <text x="1208" y="68.7" font-size="22" font-family="Cambria" text-anchor="end" font-weight="normal" font-style="italic" fill="#111111">xianyu-copywriting</text>
+  </g>
+  <g id="headline" data-pptx-bounds="64 126 593.12 322.4">
+    <text x="72" y="204.2" font-size="92" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">把学习笔记</text>
+    <text x="72" y="302.2" font-size="92" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">写成会成交的</text>
+    <rect x="64" y="328" width="472" height="120" fill="#111111" stroke="none" />
+    <text x="84" y="416.2" font-size="92" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFD43B">商品文案</text>
+  </g>
+  <g id="sub" data-pptx-bounds="72 494 466.95 99.6" fill="#111111" font-weight="normal" font-style="normal" text-anchor="start">
+    <text x="72" y="512.7" font-size="22">从自产 PDF 到闲鱼商品详情页，<tspan x="72" dy="34.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">一条文案撑起一个完整商品。</tspan></text>
+    <text x="72" y="587.3" font-size="18" font-family="Consolas" letter-spacing="0.6">5 篇真实案例 · 318 条黄金条目 · 1 道机器门禁</text>
+  </g>
+  <g id="divider" data-pptx-bounds="754 86 12 546.75">
+    <line x1="760" y1="88" x2="760" y2="632" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+    <rect x="754" y="86" width="12" height="12" fill="#111111" stroke="none" />
+  </g>
+  <g id="listing" data-pptx-bounds="817.25 107.25 372.75 538.93">
+    <rect x="830" y="120" width="360" height="470" fill="#111111" stroke="none" />
+    <rect x="818" y="108" width="360" height="470" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
+    <rect x="818" y="108" width="360" height="56" fill="#111111" stroke="none" />
+    <text x="838" y="136.6" font-size="16" font-family="Consolas" text-anchor="start" letter-spacing="1.4" font-weight="normal" font-style="normal" fill="#FFD43B">XIANYU / LISTING</text>
+    <use data-icon="tabler-outline/fish" x="1120" y="119" size="30" fill="#FFD43B" stroke-width="2" />
+    <text x="838" y="202.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">《Docker 从0到1<tspan x="838" dy="29.7" data-paragraph-soft-break="0" data-paragraph-line-break="1">保姆级全套实战笔记》</tspan></text>
+    <text x="838" y="264.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">容器虚拟化 / 镜像分层 / 数据卷</text>
+    <rect x="838" y="298.5" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <rect x="858" y="301.5" width="228" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="858" y="310.5" width="166" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="838" y="332.5" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <rect x="858" y="335.5" width="206" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="858" y="344.5" width="196" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="838" y="366.5" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <rect x="858" y="369.5" width="184" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="858" y="378.5" width="166" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="838" y="400.5" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <rect x="858" y="403.5" width="228" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="858" y="412.5" width="196" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="838" y="434.5" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <rect x="858" y="437.5" width="206" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="858" y="446.5" width="166" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="838" y="468.5" width="8" height="8" fill="#FFD43B" stroke="none" />
+    <rect x="858" y="471.5" width="184" height="2" fill="#D8DAD1" stroke="none" />
+    <rect x="858" y="480.5" width="196" height="2" fill="#D8DAD1" stroke="none" />
+    <line x1="838" y1="548" x2="1158" y2="548" fill="none" stroke="#111111" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
+    <text x="838" y="574.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">拍下后发完整版 PDF，秒发。</text>
+    <g id="stamp" transform="rotate(-6 1048 613)">
+      <rect x="960" y="590" width="176" height="46" fill="none" stroke="#1F6B4F" stroke-width="2" />
+      <text x="1048" y="616" font-size="20" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1F6B4F">GATE PASS</text>
+    </g>
+  </g>
+</svg>

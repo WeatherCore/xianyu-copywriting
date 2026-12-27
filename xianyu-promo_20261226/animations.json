@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "duration": 0.5,
+      "stagger": 0.2,
+      "trigger": "with-previous"
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "headline": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.55
+        },
+        "listing": {
+          "effect": "entrance_rise_up",
+          "order": 2,
+          "delay": 0.12,
+          "duration": 0.6
+        },
+        "top": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.04,
+          "duration": 0.4
+        },
+        "divider": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.22,
+          "duration": 0.4
+        },
+        "sub": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.3,
+          "duration": 0.45
+        }
+      }
+    },
+    "02_the_shift": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "promises": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "order": 2,
+          "delay": 0.12,
+          "duration": 0.5
+        },
+        "pull-quote": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.34,
+          "duration": 0.45
+        }
+      }
+    },
+    "03_failure": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "numbers": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.08,
+          "duration": 0.5
+        },
+        "quote": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.2,
+          "duration": 0.5
+        },
+        "verdict-stamp": {
+          "effect": "entrance_zoom",
+          "effect_options": {
+            "direction": "in_slightly"
+          },
+          "order": 4,
+          "delay": 0.46,
+          "duration": 0.35
+        },
+        "bottom-line": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.5,
+          "duration": 0.45
+        }
+      }
+    },
+    "04_standard": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "big-stats": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.08,
+          "duration": 0.5
+        },
+        "case-ledger": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "order": 3,
+          "delay": 0.16,
+          "duration": 0.55
+        },
+        "note": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.42,
+          "duration": 0.4
+        }
+      }
+    },
+    "05_full_text": {
+      "groups": {
+        "copy": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "paper-fan": {
+          "effect": "entrance_rise_up",
+          "order": 2,
+          "delay": 0.1,
+          "duration": 0.65
+        },
+        "case-legend": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.4,
+          "duration": 0.4
+        }
+      }
+    },
+    "06_skeleton": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "big-eight": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.08,
+          "duration": 0.5
+        },
+        "receipt": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "order": 3,
+          "delay": 0.14,
+          "duration": 0.65
+        }
+      }
+    },
+    "07_facts": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "zero-skip": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.08,
+          "duration": 0.5
+        },
+        "fact-rules": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "order": 3,
+          "delay": 0.16,
+          "duration": 0.5
+        },
+        "fallback": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.38,
+          "duration": 0.45
+        }
+      }
+    },
+    "08_gate": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "terminal": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "order": 2,
+          "delay": 0.1,
+          "duration": 0.55
+        },
+        "zeros": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.3,
+          "duration": 0.45
+        }
+      }
+    },
+    "09_compliance": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "stamp": {
+          "effect": "entrance_zoom",
+          "effect_options": {
+            "direction": "in_slightly"
+          },
+          "order": 2,
+          "delay": 0.1,
+          "duration": 0.35
+        },
+        "left-note": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.24,
+          "duration": 0.4
+        },
+        "red-lines": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "order": 4,
+          "delay": 0.26,
+          "duration": 0.5
+        },
+        "category-note": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.5,
+          "duration": 0.4
+        }
+      }
+    },
+    "10_workflow": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "timeline": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.1,
+          "duration": 0.6
+        },
+        "takeaway": {
+          "effect": "entrance_rise_up",
+          "order": 3,
+          "delay": 0.4,
+          "duration": 0.5
+        },
+        "note": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.5,
+          "duration": 0.4
+        }
+      }
+    },
+    "11_quickstart": {
+      "groups": {
+        "top": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "steps": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "order": 2,
+          "delay": 0.08,
+          "duration": 0.55
+        },
+        "output-card": {
+          "effect": "entrance_rise_up",
+          "order": 3,
+          "delay": 0.18,
+          "duration": 0.6
+        },
+        "repo": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.46,
+          "duration": 0.4
+        }
+      }
+    },
+    "12_closing": {
+      "groups": {
+        "headline": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.55
+        },
+        "fish-mark": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.08,
+          "duration": 0.6
+        },
+        "top": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.04,
+          "duration": 0.4
+        },
+        "subline": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.24,
+          "duration": 0.45
+        },
+        "cta": {
+          "effect": "entrance_rise_up",
+          "order": 5,
+          "delay": 0.34,
+          "duration": 0.5
+        },
+        "repo": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "delay": 0.46,
+          "duration": 0.4
+        },
+        "license": {
+          "effect": "entrance_fade",
+          "order": 7,
+          "delay": 0.54,
+          "duration": 0.4
+        }
+      }
+    }
+  }
+}

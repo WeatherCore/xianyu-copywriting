@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 801.91 129.2">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#C63C27">THE FAILURE / 真实翻车样本</text>
+    <text x="72" y="133.1" font-size="46" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">AI 写闲鱼文案，最怕写成 API 大纲</text>
+    <text x="72" y="177.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">一份 377 页 Spring 笔记，8,801 字，87 条子弹。作者本人判废。</text>
+  </g>
+  <g id="numbers" data-pptx-bounds="71.5 214 477 373.5">
+    <text x="72" y="316" font-size="120" font-family="Arial" text-anchor="start" letter-spacing="-2" font-weight="bold" font-style="normal" fill="#C63C27">8,801</text>
+    <text x="72" y="387.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">字 / 失败文案全文</text>
+    <text x="72" y="432.65" font-size="29" text-anchor="start" font-weight="bold" font-style="normal" fill="#C63C27">85.4 字</text>
+    <text x="250" y="425.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">单条均长</text>
+    <text x="250" y="449.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">黄金案例 29.8–37.1</text>
+    <line x1="72" y1="463" x2="548" y2="463" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="494.65" font-size="29" text-anchor="start" font-weight="bold" font-style="normal" fill="#C63C27">82 / 87</text>
+    <text x="250" y="487.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">条超过 45 字</text>
+    <text x="250" y="511.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">94% 的子弹超标</text>
+    <line x1="72" y1="525" x2="548" y2="525" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="556.65" font-size="29" text-anchor="start" font-weight="bold" font-style="normal" fill="#C63C27">58.3%</text>
+    <text x="250" y="549.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">英文占比</text>
+    <text x="250" y="573.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">黄金案例 20.1–38.4%</text>
+    <line x1="72" y1="587" x2="548" y2="587" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="quote" data-pptx-bounds="694 206 490.19 234.8">
+    <use data-icon="tabler-outline/quote" x="694" y="206" size="54" fill="#C63C27" stroke-width="2" />
+    <text x="694" y="300.95" font-size="27" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">“写得很乱，突出不了笔记的含金量，<tspan x="694" dy="39.15" data-paragraph-soft-break="0" data-paragraph-line-break="1">完全不同于黄金案例。”</tspan></text>
+    <text x="694" y="435.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#5F635C">— 作者本人对 v1 的判词</text>
+  </g>
+  <g id="verdict-stamp" data-pptx-bounds="931.2 471.89 217.6 92.22">
+    <g id="stamp-rot" transform="rotate(-7 1040 518)">
+      <rect x="936" y="486" width="208" height="64" fill="none" stroke="#C63C27" stroke-width="3" />
+      <text x="1040" y="519.25" font-size="25" text-anchor="middle" font-weight="bold" font-style="normal" fill="#C63C27">作者判废</text>
+    </g>
+  </g>
+  <g id="bottom-line" data-pptx-bounds="71.25 597.25 1137.5 43.55">
+    <line x1="72" y1="598" x2="1208" y2="598" fill="none" stroke="#C63C27" stroke-width="1.5" stroke-opacity="1" />
+    <text x="72" y="632.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">不是模型不会写，是规则没告诉它什么算好。</text>
+    <text x="1208" y="625.9" font-size="14" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#5F635C">来源：anti-patterns.md</text>
+  </g>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-3" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">03 / 12</text>
+  </g>
+</svg>

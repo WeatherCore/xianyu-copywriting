@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F7F2" />
+  <g id="top" data-pptx-bounds="72 56 709.32 129.2">
+    <rect x="72" y="59" width="10" height="10" fill="#FFD43B" stroke="none" />
+    <text x="92" y="67.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#111111">QUICK START / 三步开始</text>
+    <text x="72" y="131.4" font-size="44" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">三步，把它装进你的 Agent</text>
+    <text x="72" y="177.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">支持任何 Skill 机制的 AI Agent 宿主；DeepSeek Harness 已适配。</text>
+  </g>
+  <g id="steps" data-pptx-bounds="72 196 578.5 407.2">
+    <text x="72" y="236.8" font-size="48" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">01</text>
+    <text x="150" y="220.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">放入技能目录</text>
+    <rect x="150" y="244" width="500" height="78" fill="#ECEEE6" stroke="#D8DAD1" stroke-width="1" />
+    <text x="166" y="269.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#111111">Copy-Item -Recurse .\xianyu-copywriting `<tspan x="166" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1">  "$env:USERPROFILE\.dsh\skills\"</tspan></text>
+    <text x="72" y="380.8" font-size="48" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">02</text>
+    <text x="150" y="364.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">说一句触发语</text>
+    <text x="150" y="403.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">帮我挂闲鱼 / 写闲鱼文案 / 出摊文案</text>
+    <text x="72" y="492.8" font-size="48" font-family="Arial" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">03</text>
+    <text x="150" y="476.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">丢进你的笔记 PDF</text>
+    <text x="150" y="515.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">多份同系列直接一起丢，自动合并。</text>
+    <text x="72" y="597.6" font-size="16" font-family="Consolas" text-anchor="start" letter-spacing="0.4" font-weight="normal" font-style="normal" fill="#5F635C">Markdown Prompt · Few-Shot 蒸馏 · 机器自检门禁</text>
+  </g>
+  <g id="output-card" data-pptx-bounds="759.25 179.25 460.75 432.75">
+    <rect x="772" y="192" width="448" height="420" fill="#FFD43B" stroke="none" />
+    <rect x="760" y="180" width="448" height="420" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
+    <rect x="760" y="180" width="448" height="48" fill="#111111" stroke="none" />
+    <text x="780" y="207.6" font-size="16" font-family="Consolas" text-anchor="start" letter-spacing="1.4" font-weight="normal" font-style="normal" fill="#FFD43B">OUTPUT / 交付</text>
+    <text x="1188" y="206.75" font-size="15" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#FFD43B">示例输出</text>
+    <text x="780" y="267" font-size="20" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">Docker-闲鱼文案.md</text>
+    <use data-icon="tabler-outline/check" x="780" y="300" size="30" fill="#1F6B4F" stroke-width="2" />
+    <text x="820" y="315.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">自检摘要</text>
+    <text x="780" y="357.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">骨架完整｜9模块｜关键词18｜<tspan x="780" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1">3,120字｜已读42/42页</tspan></text>
+    <line x1="780" y1="432" x2="1188" y2="432" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
+    <text x="780" y="461.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#5F635C">文案全文写入工作空间；<tspan x="780" dy="24.8" data-paragraph-soft-break="0" data-paragraph-line-break="1">对话里同时贴全文，方便当场改。</tspan></text>
+    <rect x="780" y="528" width="126" height="36" fill="#111111" stroke="none" />
+    <text x="843" y="550.6" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#FFD43B">MIT License</text>
+  </g>
+  <a href="https://github.com/WeatherCore/xianyu-copywriting">
+    <g id="repo" data-pptx-bounds="760 624 430.13 28">
+      <use data-icon="simple-icons/github" x="760" y="624" size="28" fill="#111111" stroke-width="2" />
+      <text x="798" y="643.6" font-size="16" font-family="Consolas" text-anchor="start" letter-spacing="0.2" font-weight="normal" font-style="normal" fill="#111111">github.com/WeatherCore/xianyu-copywriting</text>
+    </g>
+  </a>
+  <line x1="72" y1="664" x2="1208" y2="664" fill="none" stroke="#D8DAD1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="footer-11" data-pptx-bounds="72 675 1036 15.6" fill="#5F635C" font-family="Consolas" font-size="13" font-weight="normal" font-style="normal" letter-spacing="1">
+    <text x="72" y="686.05" text-anchor="start">xianyu-copywriting / AI Skill</text>
+    <text x="1108" y="686.05" text-anchor="end">11 / 12</text>
+  </g>
+</svg>
