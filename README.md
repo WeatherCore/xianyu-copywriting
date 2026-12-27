@@ -11,9 +11,81 @@
 [![Cases](https://img.shields.io/badge/Golden_Cases-5篇-F2994A?style=flat-square)](./xianyu-copywriting/references/golden-examples.md)
 [![License](https://img.shields.io/badge/License-MIT-D4AF37?style=flat-square)](./LICENSE)
 
-[这是什么](#-这是什么) · [核心机制](#-核心机制) · [工作流](#️-工作流) · [快速开始](#-快速开始) · [项目结构](#-项目结构)
+[推广 PPT](#项目介绍-ppt) · [这是什么](#-这是什么) · [核心机制](#-核心机制) · [工作流](#️-工作流) · [快速开始](#-快速开始) · [项目结构](#-项目结构)
 
 </div>
+
+---
+
+## 项目介绍 PPT
+
+<p align="center">
+  <b>12 页，从真实翻车样本到五篇黄金案例、冻结骨架、事实反推、gate.py 机器体检与合规红线。</b><br>
+  <a href="./assets/xianyu-copywriting-promo.pptx"><b>下载 PPTX</b></a> · 点击任意幻灯片查看大图
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/slide-01-cover.png"><img src="./assets/slide-01-cover.png" alt="01 封面" width="420"></a><br>
+      <sub><b>01</b> · 封面</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/slide-02-the-shift.png"><img src="./assets/slide-02-the-shift.png" alt="02 为什么是商品详情页" width="420"></a><br>
+      <sub><b>02</b> · 为什么是商品详情页</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/slide-03-failure.png"><img src="./assets/slide-03-failure.png" alt="03 真实翻车样本" width="420"></a><br>
+      <sub><b>03</b> · 真实翻车样本</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/slide-04-standard.png"><img src="./assets/slide-04-standard.png" alt="04 五篇黄金基准" width="420"></a><br>
+      <sub><b>04</b> · 五篇黄金基准</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/slide-05-full-text.png"><img src="./assets/slide-05-full-text.png" alt="05 全文 Few-Shot" width="420"></a><br>
+      <sub><b>05</b> · 全文 Few-Shot</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/slide-06-skeleton.png"><img src="./assets/slide-06-skeleton.png" alt="06 冻结骨架" width="420"></a><br>
+      <sub><b>06</b> · 冻结骨架</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/slide-07-facts.png"><img src="./assets/slide-07-facts.png" alt="07 事实反推" width="420"></a><br>
+      <sub><b>07</b> · 事实反推</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/slide-08-gate.png"><img src="./assets/slide-08-gate.png" alt="08 机器体检" width="420"></a><br>
+      <sub><b>08</b> · 机器体检</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/slide-09-compliance.png"><img src="./assets/slide-09-compliance.png" alt="09 合规红线" width="420"></a><br>
+      <sub><b>09</b> · 合规红线</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/slide-10-workflow.png"><img src="./assets/slide-10-workflow.png" alt="10 六步工作流" width="420"></a><br>
+      <sub><b>10</b> · 六步工作流</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/slide-11-quickstart.png"><img src="./assets/slide-11-quickstart.png" alt="11 三步开始" width="420"></a><br>
+      <sub><b>11</b> · 三步开始</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/slide-12-closing.png"><img src="./assets/slide-12-closing.png" alt="12 收束与 CTA" width="420"></a><br>
+      <sub><b>12</b> · 收束与 CTA</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -150,6 +222,9 @@ xianyu-copywriting/
 │   │   └── ⚠️ anti-patterns.md          # 真实翻车案例逐条拆解（生成前必读）
 │   └── 🛠️ scripts/
 │       └── 🔬 gate.py                   # 文案体检：对照五案例实测分布挂号硬信号
+├── 📁 assets/                            # README 展示资源
+│   ├── 🖼️ slide-01-cover.png ~ slide-12-closing.png  # 12 页幻灯片截图
+│   └── 📊 xianyu-copywriting-promo.pptx       # 12 页推广 PPT
 ├── 📝 README.md                         # 本文件
 ├── 🪪 Description.md                    # 中英双版项目名片（GitHub About 可直接粘贴）
 └── ⚖️ LICENSE                           # MIT License
